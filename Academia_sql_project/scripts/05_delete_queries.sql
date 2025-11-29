@@ -1,0 +1,8 @@
+DELETE FROM FREQUENCIA
+WHERE frequencia_id = 1;
+
+DELETE FROM TREINO_EXERCICIO
+WHERE treino_id = 2 AND exercicio_id = 2;
+
+DELETE FROM AVALIACAO_FISICA
+WHERE avaliacao_id = 2;
